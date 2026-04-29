@@ -1,0 +1,11 @@
+DATA_BLOCK "MotorConfig"
+VAR
+    SpeedSetpoint : INT := 1500; // rpm
+    Enabled       : BOOL := TRUE;
+END_VAR
+
+/* Siemens style block comment. */
+BEGIN
+    SpeedSetpoint := 1200;
+    Enabled := TRUE; (* keep enabled by default *)
+END_DATA_BLOCK

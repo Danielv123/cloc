@@ -1,0 +1,22 @@
+FUNCTION_BLOCK MotorStart
+VAR_INPUT
+    Start : BOOL; // operator start command
+    Stop  : BOOL;
+END_VAR
+
+VAR_OUTPUT
+    Run : BOOL;
+END_VAR
+
+(* Startup latch logic.
+   This block comment should count as comments. *)
+// Interlock handling.
+IF Start AND NOT Stop THEN
+    Run := TRUE;  // energize output
+ELSIF Stop THEN
+    Run := FALSE;
+END_IF;
+
+Message := 'literal // not a comment';
+ModeText := "literal (* not a comment *)";
+END_FUNCTION_BLOCK

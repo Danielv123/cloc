@@ -470,6 +470,12 @@ my @Tests = (
                     'args' => '../tests/inputs/vbox.fxml',
                 },
                 {
+                    'name' => 'IEC61131-3',
+                    'ref'  => '../tests/outputs/IEC61131-3.yaml',
+                    'args' => '../tests/inputs/IEC61131-3.scl ' .
+                              '../tests/inputs/IEC61131-3.s7dcl',
+                },
+                {
                     'name' => 'F#',
                     'ref'  => '../tests/outputs/fsharp.fs.yaml',
                     'args' => '../tests/inputs/fsharp.fs',

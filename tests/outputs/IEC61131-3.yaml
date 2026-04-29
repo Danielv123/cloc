@@ -1,0 +1,21 @@
+---
+# github.com/AlDanial/cloc
+header : 
+  cloc_url           : github.com/AlDanial/cloc
+  cloc_version       : 2.09
+  elapsed_seconds    : 0.0430850982666016
+  n_files            : 2
+  n_lines            : 33
+  files_per_second   : 46.4197618309797
+  lines_per_second   : 765.926070211165
+  report_file        : tests/outputs/IEC61131-3.yaml
+'IEC61131-3' :
+  nFiles: 2
+  blank: 4
+  comment: 4
+  code: 25
+SUM: 
+  blank: 4
+  comment: 4
+  code: 25
+  nFiles: 2
